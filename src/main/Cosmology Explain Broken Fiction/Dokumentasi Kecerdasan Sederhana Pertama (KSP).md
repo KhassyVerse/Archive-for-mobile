@@ -133,11 +133,23 @@ Siklus berlanjut hingga kecerdasan kuno muncul dan menjadi awal pemikiran sederh
 
 Muncullah kelahiran biologis kuno. Belum dapat disebut sebagai kehidupan makhluk pertama karena masih merupakan masa awal.
 
-### 6.2. Cakupan Branching Reinkarnasi KSP
+### **6.2. Cakupan Branching Reinkarnasi KSP**
 
-Branching reinkarnasi KSP hanya digunakan untuk menjawab kesadaran pertama, munculnya kehendak, dan evolusi kecerdasan. Konsep ini bukan untuk menjawab misteri asal-usul alam semesta.
+*Branching* reinkarnasi KSP berfungsi untuk menjawab kemunculan kesadaran pertama, munculnya kehendak, serta evolusi kecerdasan, dan bukan untuk menjawab misteri asal-usul alam semesta tanpa awal.
 
-Bekas Kematian KSP dan branching reinkarnasi KSP tidak sama. Penulis fiksi ini belum menemukan titik temu mengenai bagaimana bekas kematian KSP dapat tersambung ke biologis, sehingga muncul dilema baru.
+### **6.3. Bekas Kematian KSP dan Pembentukan Lingkungan Fisik Awal**
+
+Bekas kematian KSP tidak identik dengan *branching* reinkarnasi KSP, melainkan merupakan residu atau pecahan yang ditinggalkan dari setiap peristiwa kematian dan ledakan fragmentasi KSP.
+
+* **Akumulasi Pecahan:** Karena siklus kematian, fragmentasi, dan reinkarnasi KSP berlangsung secara berulang dalam jumlah yang tak terhitung, pecahan-pecahan dari setiap ledakan kematian tersebut tidak lenyap, melainkan terus menumpuk dan mengendap.
+
+* **Pemuaian dan Tekanan Kepadatan:** Tumpukan ledakan serta residu fragmentasi yang masif tersebut mengalami pemuaian sekaligus saling mendesak satu sama lain. Kondisi ini menciptakan tekanan kepadatan yang ekstrem—sebuah keadaan penuh, berat, dan menekan secara struktural tanpa adanya agen atau entitas yang melakukan penekanan tersebut.
+
+* **Kelahiran Materi dan Lingkungan:** Dari proses pemuaian dan desakan kepadatan yang terus menumpuk itulah sifat **padat**, **materi**, serta kondisi **fisik awal** terbentuk. Akumulasi fisik awal ini menjadi wadah atau **lingkungan** tempat bekas-bekas KSP terus mengendap.
+
+* **Perbedaan Fisik Semesta dan Alam Fisik Dunia:** Kondisi fisik mentah yang terbentuk pada skala semesta (yang bersifat padat dan menekan) tidak sama dengan alam fisik lokal pada tingkat dunia. Alam fisik dunia merupakan produk turunan dari proses lanjutan di dalam sistem, sehingga memiliki karakteristik dan keteraturan fisik yang berbeda dari kondisi fisik semesta pada tahap awal.
+
+Dengan demikian, bekas kematian KSP bertindak sebagai jembatan dari ranah non-fisik menuju pembentukan substrat material dan lingkungan awal, yang pada tahap selanjutnya memungkinkan munculnya struktur biologis kuno sebelum peristiwa sinkronisasi jiwa pada Koreksi Pertama.
 
 ## **7. Penjelasan Branching Reinkarnasi dengan Bahasa Sederhana**
 
