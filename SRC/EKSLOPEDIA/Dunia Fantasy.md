@@ -32,19 +32,61 @@ Suclis adalah *termination condition*. Ia membekukan progresi transendensi. Ia b
 
 ## 2. Kondisi Dunia Kemungkinan
 
-**Aksioma 1: All Noumena Worlds** adalah struktur $(P,I,U,N; f,g,h)$ dengan $P,I,U,N$ himpunan dunia yang saling lepas, $f:P\to I$, $g:I\to U$, dan $h:U\to N$, sedemikian sehingga setiap dunia possible berkorespondensi dengan satu dunia impossible, setiap dunia impossible dengan satu dunia unexpected, dan setiap dunia unexpected dengan satu dunia never imagined before.
+**Aksioma 1 (Struktur Modal All Noumena Worlds).**
 
-Rantai korespondensinya adalah:
+All Noumena Worlds adalah struktur
+
+$$
+\mathcal{A}=(P,I,U,N;f,g,h)
+$$
+
+dengan ketentuan sebagai berikut:
+
+1. \(P,I,U,N\) adalah empat himpunan dunia yang **saling lepas**. Tidak ada dunia yang sekaligus menjadi anggota dua kategori. Sebuah dunia possible bukan dunia impossible; sebuah dunia unexpected bukan dunia never imagined before.
+2. Masing-masing dari \(P,I,U,N\) bersifat **tak hingga**. Rantai \(P\to I\to U\to N\) **bukan** berarti hanya ada empat dunia, dan **bukan** berarti ada empat lapis kosong yang diberi nama megah. Yang ada adalah **empat kategori modal tak hingga**, masing-masing berisi dunia-dunia dengan status keterbacaan yang berbeda.
+3. \(f:P\to I\), \(g:I\to U\), dan \(h:U\to N\) adalah **korespondensi modal total**. Setiap dunia di \(P\) memiliki pasangan korespondensi di \(I\) melalui \(f\); setiap dunia di \(I\) memiliki pasangan di \(U\) melalui \(g\); setiap dunia di \(U\) memiliki pasangan di \(N\) melalui \(h\). Korespondensi ini **bukan relasi kausal**, **bukan relasi identitas**, dan **bukan hubungan versi alternatif**. Ia mengikat status modal, bukan nasib individu.
+4. Notasi \((P,I,U,N;f,g,h)\) adalah **peta modal**, bukan daftar isi dunia. Ia menyatakan jenis, batas, dan relasi keterbacaan antarkategori. Isi setiap dunia tidak direduksi menjadi notasi; notasi hanya menjelaskan mengapa dunia-dunia itu tidak dapat diperlakukan sebagai satu jenis realitas yang sama.
+5. Rantai
 
 $$
 P \to I \to U \to N
 $$
 
-**(All Possible Worlds):** Kondisi ini berisi dunia-dunia kemungkinan. Setiap dunia adalah *possible world* dengan identitas sendiri. Bukan cabang probabilitas, bukan fraktal keputusan, bukan parallel world berisi versi alternatif individu yang sama.
+adalah rantai **korespondensi modal**, bukan tangga kekuatan dan bukan hierarki ruang. \(N\) tidak “lebih kuat” dari \(U\) dalam pengertian tiering sederhana; \(N\) adalah kategori dunia yang **tidak dapat dibaca dengan kerangka logika \(U\)**, sebagaimana \(U\) tidak dapat dibaca sepenuhnya dengan kerangka \(P\).
 
-**Aksioma 2 (Populasi Mandiri):** Setiap dunia memiliki populasi makhluk hidupnya sendiri. Individu di satu dunia berbeda dari individu di dunia lain—bukan counterpart, bukan versi alternatif.
+**Penjelasan Aksioma 1.**
 
-**Aksioma 3 (Perpindahan sebagai Mekanisme):** Entitas dapat berpindah antardunia melalui mekanisme tertentu, misalnya menembus kaca. Mekanisme ini tidak mengubah hakikat ontologis hubungan antardunia. Dunia-dunia itu tetap possible worlds yang berbeda secara identitas.
+**a. \(P\) — Possible Worlds.**
+
+\(P\) berisi dunia-dunia yang konsisten dengan kerangka logika dan kausalitas dasar: identitas stabil, sebab-akibat terlacak, dan hukum internal dapat diprediksi. Dunia di \(P\) **bukan cabang probabilitas**, **bukan parallel world berisi versi alternatif individu yang sama**, dan **bukan fraktal keputusan**. Setiap dunia di \(P\) memiliki populasi mandiri dan identitas lokalnya sendiri.
+
+**b. \(I\) — Impossible Worlds.**
+
+\(I\) berisi dunia-dunia yang kontradiksinya bersifat internal. Ini bukan sekadar dunia dengan hukum fisika berbeda—dunia dengan gravitasi terbalik masih possible bagi dirinya sendiri. Dunia di \(I\) adalah dunia tempat pernyataan seperti “\(A=A\)” dan “\(A=\text{bukan }A\)” dapat berlaku bersamaan tanpa sistemnya runtuh. Karena itu, \(I\) tidak dapat direduksi menjadi \(P\), dan entitas dari \(P\) yang masuk ke \(I\) tanpa translasi modal akan mengalami dekohesi identitas.
+
+**c. \(U\) — Unexpected Worlds.**
+
+\(U\) berisi dunia-dunia yang hasilnya tidak dapat diprediksi bahkan dengan data lengkap dari sistem sebelumnya. Ini bukan “acak”, melainkan **sumber penentuannya berada di luar kerangka prediksi**. Efek bisa mendahului sebab; sebab bisa berupa ketiadaan; pola bisa muncul tanpa pola induk yang sah. \(U\) adalah kategori dunia yang membuat ekspektasi dari \(P\) dan \(I\) menjadi tidak cukup.
+
+**d. \(N\) — Never Imagined Before Worlds.**
+
+\(N\) berisi dunia-dunia yang logikanya **belum pernah terpikirkan** oleh kerangka pengamat di bawahnya. Ini bukan berarti \(N\) kosong, bukan berarti \(N\) tanpa logika, dan bukan berarti \(N\) sekadar “dunia aneh”. \(N\) adalah kategori dunia yang **tidak dapat dihabiskan oleh enumerasi kemungkinan**. Ketika pengamat dari \(P\), \(I\), atau \(U\) mencoba membayangkan \(N\), yang runtuh bukan hanya prediksinya, tetapi **kategori yang dipakai untuk memprediksi**. Karena itu, \(N\) tidak boleh ditulis sebagai “logika kosong”; ia adalah **logika yang belum tersedia bagi kerangka bawah**, dan justru karena itu tidak bisa diremehkan.
+
+**e. Konsekuensi rantai \(P\to I\to U\to N\).**
+
+Rantai ini tidak mengatakan bahwa \(N\) adalah “lantai tertinggi”. Ia mengatakan bahwa setiap kategori memiliki **mode keterbacaan** yang berbeda. Perpindahan dari \(P\) ke \(I\), dari \(I\) ke \(U\), atau dari \(U\) ke \(N\) bukan perpindahan spasial biasa. Itu adalah **translasi modal**: entitas harus kehilangan sebagian kerangka identitas, kausalitas, atau imajinasi yang membentuknya. Karena itu, tidak semua entitas dapat melewati rantai ini tanpa hancur.
+
+---
+
+**Aksioma 2 (Populasi Mandiri).**
+
+Setiap dunia di \(P,I,U,N\) memiliki populasi makhluk hidupnya sendiri. Individu di satu dunia berbeda dari individu di dunia lain. Mereka **bukan counterpart**, **bukan versi alternatif**, dan **bukan salinan identitas** dari individu di dunia lain. Korespondensi modal melalui \(f,g,h\) tidak menyatukan identitas mereka; ia hanya menghubungkan status modal dunianya.
+
+**Aksioma 3 (Perpindahan sebagai Translasi Modal).**
+
+Entitas dapat berpindah antardunia melalui mekanisme tertentu—misalnya menembus kaca—tetapi mekanisme itu tidak mengubah hakikat ontologis hubungan antardunia. Perpindahan bukan sekadar “membuka portal”; ia menuntut entitas beradaptasi dengan kerangka modal dunia tujuan. Dunia-dunia di \(P,I,U,N\) tetap berbeda secara identitas, dan perpindahan tidak menjadikan mereka satu dunia yang sama.
+
+---
 
 ## 3. Kondisi Tanpa Skala
 
