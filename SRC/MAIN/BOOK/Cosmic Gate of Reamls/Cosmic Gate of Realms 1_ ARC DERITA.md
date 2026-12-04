@@ -1,9 +1,3 @@
-[ DEAD DOVE: DO NOT EAT ]
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ━━━━━
-
-Cosmic Gate of Earth
-
 ARC: DERITA – Lolous & Goveren
 
 (Cerita sampingan, terjadi di luar ruang dan waktu fasilitas O.N.G)
@@ -914,11 +908,11 @@ Harlen membuka mulut. Menutup lagi. Tenggorokannya terasa kering.
 
 Anak itu membungkuk. Formal. Seperti pelayan kerajaan menyambut tamu agung.
 
-"Aku. Lolous. The Fallen God's Depravity—baru saja tiba."
+"Aku. Lolous. Outer Ring Depravity—baru saja tiba."
 
 Harlen mengerjap. Dahi mengernyit.
 
-"The Fa—The Fallen apa?"
+"Outer Ri-Ring apa?"
 
 Lolous menatapnya. Matanya yang hitam pekat itu tak berkedip. Lalu ia menggeleng kecil.
 
@@ -1008,7 +1002,7 @@ Harlen segera melepaskan. "Maaf." Ia menggeser berat badannya ke belakang. "Tapi
 
 Lolous tidak menjawab. Ia menyilangkan tangan di dada. "Kau ingin tanya apa lagi? Satu."
 
-"Aku belum tahu kau itu apa. Temanku bilang kau memiliki neraka. 'The Fallen Gods.' Kenapa dewa bisa jatuh?"
+"Aku belum tahu kau itu apa. Temanku bilang kau memiliki neraka. 'Outer Ring' maksudnya di luar cincin itu apa?"
 
 Lolous terdiam. Matanya yang hitam menatap ke suatu tempat di antara kepala Harlen dan langit di belakangnya.
 
