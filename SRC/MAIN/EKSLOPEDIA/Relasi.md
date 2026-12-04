@@ -2,7 +2,7 @@
 
 1\. Definisi Inti Relasi
 
-Relasi adalah "benang merah konseptual" yang menghubungkan satu dunia (label realitas) dengan dunia lain, berfungsi sebagai syarat mutlak keabsahan untuk memungkinkan perpindahan antar realitas, tetapi ia sama sekali tidak berfungsi sebagai jalur fisik, jarak, atau media transportasi.
+Relasi adalah "benang merah konseptual" yang menghubungkan satu Dunia dengan Dunia lain, berfungsi sebagai syarat mutlak keabsahan untuk memungkinkan perpindahan antar realitas, tetapi ia sama sekali tidak berfungsi sebagai jalur fisik, jarak, atau media transportasi.
 
 Singkatnya: Relasi adalah "hak akses logis", bukan "jalan".
 
@@ -12,7 +12,7 @@ Agar tidak salah kaprah, saya tekankan dulu negatifnya:
 
 · BUKAN lorong dimensi, portal, atau gerbang.  
 · BUKAN gelombang energi atau medan fisika yang merambat.  
-· BUKAN pemendek jarak (karena jarak fisik antar dunia tidak ada secara literal).  
+· BUKAN pemendek jarak (karena jarak fisik antar Dunia tidak ada secara literal).  
 · BUKAN penyebab perpindahan (ia hanya syarat, bukan pemicu).
 
 Relasi murni bersifat abstrak dan non-spasial.
@@ -23,10 +23,10 @@ Relasi lahir dari jejak pemikiran kolektif atau individual, meliputi:
 
 · Sejarah yang diwariskan turun-temurun.  
 · Bahasa dan istilah yang digunakan bersama.  
-· Ingatan atau dongeng tentang dunia lain, meskipun bentuknya sudah berubah seiring waktu.  
+· Ingatan atau dongeng tentang Dunia lain, meskipun bentuknya sudah berubah seiring waktu.  
 · Hubungan darah (misal: Ibu MC adalah elf dari Dunia Fantasy, sehingga darahnya membawa tautan konseptual).
 
-Selama sebuah dunia masih disebut, dipikirkan, atau dibayangkan oleh entitas di dunia lain, maka Relasi di antara keduanya tetap hidup. Jika tidak ada satu pun makhluk yang mengingat konsep dunia lain, maka Relasi itu mati/putus—bukan terhalang, tetapi secara logika sudah punah.
+Selama sebuah Dunia masih disebut, dipikirkan, atau dibayangkan oleh entitas di Dunia lain, maka Relasi di antara keduanya tetap hidup. Jika tidak ada satu pun makhluk yang mengingat konsep Dunia lain, maka Relasi itu mati/putus—bukan terhalang, tetapi secara logika sudah punah.
 
 4\. Fungsi Relasi dalam Perpindahan (Kedip)
 
@@ -72,7 +72,7 @@ Aturan ini berlaku universal dan sama rata untuk semua makhluk di semua 4 Dunia:
 
 · Tidak ada privilege tokoh utama: Sang MC tidak memiliki peluang lebih besar hanya karena ia pusat cerita.  
 · Sepanjang sejarah fiksi, hanya ada sekitar 12 karakter (2-3 per Dunia) yang berhasil berpindah.  
-· Tidak ada yang sadar: Karena transisi mulus tanpa proses, 12 karakter itu tidak pernah tahu bahwa mereka telah pindah dunia. Mereka menganggapnya sebagai mimpi, halusinasi, atau "tempat asing yang ternyata masih di dunia sendiri."
+· Tidak ada yang sadar: Karena transisi mulus tanpa proses, 12 karakter itu tidak pernah tahu bahwa mereka telah pindah Dunia. Mereka menganggapnya sebagai mimpi, halusinasi, atau "tempat asing yang ternyata masih di Dunia sendiri."
 
 8\. Kesimpulan Final
 
