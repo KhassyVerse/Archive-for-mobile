@@ -1,6 +1,6 @@
-# **Blue Print Explanation Event 3** 
+# Blue Print Explanation Event 3
 
-# **Part, Node, dan Tumpukan Dunia** 
+## Part, Node, dan Tumpukan Dunia
 
 Sofia sudah duduk di beranda selama sepuluh menit. Mungkin lebih. Ia kehilangan hitungan. Teh di depannya sudah dingin, permukaannya tenang seperti cermin kecil yang tidak pernah memantulkan apa pun selain langit kelabu di atasnya. 
 
