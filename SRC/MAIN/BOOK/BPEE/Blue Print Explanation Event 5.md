@@ -242,8 +242,6 @@ Sofia mengalihkan pandangannya kepada Hazah. "Jadi, aku tidak bisa begitu saja m
 
 Kanvas itu kemudian perlahan memudar. Tidak ada suara atau gerakan dramatis. Gambarnya hanya menghilang, menyisakan permukaan putih yang kosong.
 
-### Ranah Kuliah
-
 Sofia kini melihat sebuah ruangan dengan beberapa meja. Di atas masing-masing meja terdapat dokumen, stempel, dan sebuah papan nama lembaga.
 
 Seorang petugas duduk di meja pertama. Ia memeriksa sebuah sertifikat, lalu memberikan stempel pengesahan.
