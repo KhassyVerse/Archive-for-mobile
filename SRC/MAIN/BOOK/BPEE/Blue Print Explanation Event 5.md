@@ -198,186 +198,210 @@ Sofia menatap dadu itu lama. Ia melihat sisi-sisinya berputar, berkedip, berubah
 
 ---
 
-Sofia mengangkat kepalanya. "Tiga lagi?"
+Dadu itu perlahan menghilang.
 
-"Ranah SMA. Ranah Kuliah. Ranah Profesor."
+Sebagai gantinya, muncul sebuah kanvas besar yang berdiri tegak di hadapan Sofia. Permukaannya putih, tanpa bingkai. Namun, ketika Sofia memperhatikannya, berbagai gambaran mulai muncul di atas kanvas tersebut.
 
-Sofia menatapnya. "Apa yang terjadi di sana?"
+Ia melihat sebuah pintu yang terbuka sekaligus tertutup. Seseorang yang sedang berdiri sekaligus duduk. Sebuah ruangan yang berada di dalam ruangan itu sendiri.
 
-Hazah tersenyum—senyum yang tidak kekanak-kanakan, tidak juga dewasa. Hanya... tua. "Di ranah SMA, kau akan belajar bahwa dua hal yang bertentangan bisa sama-sama benar. Bukan karena salah satunya salah. Tapi karena logika di sana lebih tinggi dari logika yang bisa menampung kontradiksi."
+Sofia mengernyit.
 
-"Di ranah Kuliah, kau akan belajar bahwa sistem logika tidak bisa membuktikan dirinya sendiri. Kau butuh sistem lain untuk membuktikannya. Dan sistem lain itu butuh sistem lain lagi. Dan seterusnya. Tanpa akhir."
+"Ini lukisan?"
 
-"Dan di ranah Profesor..."
+"Perhatikan lebih dekat," kata Hazah.
 
-Hazah berhenti. Matanya menatap Sofia dengan intensitas yang aneh. "Di ranah Profesor, kau akan belajar bahwa logika—logika yang kau anggap mutlak, logika yang kau gunakan untuk menilai benar dan salah, logika yang kau pakai untuk berkata 'ini masuk akal' dan 'ini tidak masuk akal'—itu semua hanyalah salah satu cara kerja realitas. Bukan cara kerja tertinggi. Bukan standar mutlak. Hanya... satu dari banyak."
+Sofia mendekat. Ia memperhatikan pintu itu. Tidak ada dua pintu yang berbeda. Tidak ada pergantian keadaan. Pintu yang sama benar-benar tergambar terbuka dan tertutup sekaligus.
 
-Sofia menatapnya. "Dan kau akan menunjukkan itu padaku?"
+"Bagaimana mungkin?"
 
-"Ya."
+"Menurut pemahamanmu, keadaan itu saling bertentangan."
 
-"Dan aku akan keluar dengan selamat?"
+"Karena pintu tidak mungkin terbuka dan tertutup pada saat yang sama."
 
-"Ya. Tapi kau tidak akan sama."
+Hazah mengangguk. "Itu penilaian berdasarkan logika yang biasa kau gunakan."
 
-Sofia menarik napas. Dalam. Perlahan.
+Sofia kembali memandangi kanvas. "Tapi keduanya ada di sini."
 
-"Tunjukkan."
+"Ya. Keduanya hadir dalam gambaran yang sama. Kau tidak perlu menganggap salah satunya sebagai kesalahan hanya karena keduanya bertentangan."
 
----
+Sofia mengamati bagian lain dari lukisan. Seseorang yang berdiri sekaligus duduk. Ruangan yang berada di dalam dirinya sendiri. Tidak ada bagian yang menghilang ketika ia memperhatikan bagian lainnya.
 
-Hazah mengangkat tangannya. Dadu itu menghilang. Meja itu menghilang. Timbangan itu menghilang.
+"Jadi, di ranah ini, kontradiksi bisa sama-sama berlaku?"
 
-Yang tersisa hanyalah Sofia, Hazah, dan... sesuatu.
+"Benar. Bukan karena salah satunya diam-diam tidak benar. Keduanya dapat hadir dalam keadaan yang sama."
 
-Sesuatu yang tidak bisa Sofia gambarkan. Bukan cahaya. Bukan kegelapan. Bukan ruang. Bukan waktu. Hanya... sesuatu. Sesuatu yang terasa seperti sedang berdiri di hadapan sesuatu yang sangat besar. Sesuatu yang tidak bisa ia pahami. Sesuatu yang tidak bisa ia masuki.
+Sofia terdiam. Ia mencoba memahami lukisan itu dengan kebiasaan berpikirnya, tetapi setiap kali ia menetapkan salah satu keadaan, keadaan lainnya tetap berada di sana.
 
-"Ini ranah Profesor," kata Hazah. "Atau lebih tepatnya, ini adalah ambang menuju ranah Profesor. Kau tidak bisa masuk sepenuhnya. Tidak ada pengamat di bawah yang bisa masuk sepenuhnya. Tapi kau bisa melihat."
+"Ini berbeda dari yang sebelumnya."
 
-Sofia menatap. Ia melihat... dirinya sendiri. Duduk di beranda. Menulis catatan. Bertanya pada Hazah. Membaca buku. Berpikir.
+"Tentu. Ini ranah SMA."
 
-"Apa ini?"
+Sofia mengalihkan pandangannya kepada Hazah. "Jadi, aku tidak bisa begitu saja menggunakan aturan yang sama untuk menilai semua yang kulihat?"
 
-"Ini adalah dirimu. Seperti yang kau lihat. Seperti yang kau pahami. Seperti yang kau definisikan. Kau melihat dirimu sebagai 'Sofia'. Sebagai 'pengamat'. Sebagai 'orang yang bertanya'. Itu adalah logika PAUD. Identitas. Perbedaan. Kau adalah kau. Bukan aku. Bukan Hazah. Bukan meja."
+"Jangan terburu-buru menyamakan semuanya. Perhatikan dahulu apa yang sedang kau hadapi."
 
-Sofia mengangguk.
+Kanvas itu kemudian perlahan memudar. Tidak ada suara atau gerakan dramatis. Gambarnya hanya menghilang, menyisakan permukaan putih yang kosong.
 
-"Tapi lihat lebih dekat."
+### Ranah Kuliah
 
-Sofia melihat lebih dekat. Ia melihat dirinya sendiri—tapi tidak hanya satu. Ia melihat dirinya yang sedang bertanya. Dirinya yang sedang membaca. Dirinya yang sedang tidur. Dirinya yang sedang menangis. Dirinya yang sedang tertawa. Dirinya yang sedang mati. Dirinya yang sedang lahir. Semua versi dirinya. Semua kemungkinan dirinya. Semua... Sofia.
+Sofia kini melihat sebuah ruangan dengan beberapa meja. Di atas masing-masing meja terdapat dokumen, stempel, dan sebuah papan nama lembaga.
 
-"Apa ini?" tanyanya lagi, suaranya bergetar.
+Seorang petugas duduk di meja pertama. Ia memeriksa sebuah sertifikat, lalu memberikan stempel pengesahan.
 
-"Ini adalah dirimu di ranah SMA. Kau bukan hanya satu. Kau adalah banyak. Kau adalah kontradiksi. Kau adalah 'Sofia yang bertanya' dan 'Sofia yang tidak bertanya' pada saat yang sama. Kau adalah 'Sofia yang hidup' dan 'Sofia yang mati' pada saat yang sama. Bukan karena salah satunya salah. Tapi karena logika di sini lebih tinggi dari logika yang bisa menampung kontradiksi."
+"Dokumen itu sudah sah?" tanya Sofia.
 
-Sofia menatap semua versi dirinya. Ia merasa... hancur. Bukan secara fisik. Tapi secara kognitif. Seperti ada sesuatu di dalam dirinya yang retak.
+"Menurut lembaga ini, ya," jawab Hazah.
 
-"Lalu... siapa aku?"
+Sofia memperhatikan dokumen tersebut. "Lalu siapa yang mengesahkan lembaganya?"
 
-"Kau adalah semua ini. Dan kau bukan semua ini. Kau adalah pengamat yang melihat semua ini. Tapi pengamat itu sendiri... adalah salah satu dari semua ini. Kau tidak bisa keluar dari dirimu sendiri untuk mengamati dirimu sendiri. Kau butuh sistem lain. Dan sistem lain itu butuh sistem lain lagi."
+Hazah menunjuk meja berikutnya.
 
-Sofia menutup matanya. "Aku tidak mau melihat lagi."
+Di sana, terdapat lembaga lain yang bertugas mengesahkan lembaga pertama. Namun, ketika Sofia memperhatikan dokumen milik lembaga kedua, ia menemukan bahwa lembaga itu juga memerlukan pengesahan dari lembaga lain.
 
-"Kau harus melihat. Ini baru ranah Kuliah."
+Meja berikutnya memiliki dokumen yang sama. Begitu pula meja setelahnya.
 
-Sofia membuka matanya. Ia melihat... sistem. Bukan dirinya. Bukan meja. Bukan bola. Tapi sistem. Jaringan. Relasi. Koneksi. Semua hal yang pernah ia pikirkan, semua hal yang pernah ia lihat, semua hal yang pernah ia definisikan—semuanya terhubung dalam satu jaringan raksasa. Dan di tengah jaringan itu, ada... kekosongan. Bukan kekosongan yang gelap. Kekosongan yang terang. Kekosongan yang membuat semua yang lain bisa terlihat.
-
-"Apa itu?" tanya Sofia.
-
-"Itu adalah fondasi. Fondasi dari semua sistem logika. Kau tidak bisa membuktikan fondasi itu dengan sistem itu sendiri. Kau butuh sistem lain. Dan sistem lain itu butuh fondasi lain lagi. Dan seterusnya. Tanpa akhir. Tanpa dasar. Tanpa kepastian."
-
-Sofia menatap kekosongan itu. "Jadi... tidak ada dasar?"
-
-"Tidak ada dasar yang bisa dibuktikan. Hanya ada dasar yang bisa diterima. Kau menerima bahwa 'A adalah A' karena kau tidak bisa membayangkan dunia di mana 'A bukan A'. Tapi itu bukan bukti. Itu hanya... kebiasaan. Konvensi. Kesepakatan yang tidak pernah kau buat tapi selalu kau ikuti."
-
-Sofia merasakan sesuatu yang dingin di dalam dirinya. "Jadi... semua logikaku... semua keyakinanku tentang benar dan salah... itu hanya... kesepakatan?"
+"Jadi, lembaga pertama membutuhkan pengesahan lembaga kedua. Lembaga kedua membutuhkan lembaga ketiga, dan begitu seterusnya?"
 
 "Ya."
 
-"Dan tidak ada yang lebih tinggi?"
+"Kalau begitu, siapa yang mengesahkan lembaga terakhir?"
 
-"Ada. Tapi bukan 'lebih tinggi' dalam arti 'lebih benar'. Hanya... berbeda. Cara kerja yang berbeda. Logika yang berbeda. Standar yang berbeda."
+Hazah tidak langsung menjawab.
 
-Sofia menutup matanya lagi. "Aku tidak mau melihat lagi."
+Sofia memperhatikan ruangan itu. Meja-meja tersebut tersusun memanjang. Semakin jauh ia melihat, semakin banyak meja yang muncul. Setiap lembaga memiliki dokumen pengesahannya sendiri, tetapi dokumen itu kembali membutuhkan pengesahan dari lembaga lain.
 
-"Kau harus melihat. Ini ranah Profesor."
+"Apakah ada satu lembaga yang tidak membutuhkan pengesahan?"
 
-Sofia membuka matanya. Ia melihat... dirinya sendiri. Lagi. Tapi kali ini, ia melihat dirinya sedang melihat dirinya. Dan di dalam dirinya yang melihat dirinya, ada dirinya yang lain lagi. Dan di dalamnya, ada dirinya yang lain lagi. Tak terbatas. Tak berujung. Seperti cermin yang saling berhadapan.
+"Pertanyaan itulah yang perlu kau perhatikan."
 
-"Apa ini?"
+Sofia kembali melihat dokumen-dokumen tersebut. Ia mulai memahami persoalannya.
 
-"Ini adalah dirimu di ranah Profesor. Kau melihat dirimu. Tapi kau tidak bisa melihat dirimu yang sedang melihat. Kau butuh cermin lain. Dan cermin itu butuh cermin lain lagi. Dan seterusnya. Kau tidak pernah bisa mencapai dasar. Kau tidak pernah bisa mencapai 'Sofia yang sebenarnya'. Kau hanya bisa mencapai 'Sofia yang dilihat oleh Sofia'. Dan itu bukan Sofia. Itu hanya pantulan."
+Sebuah sistem tidak dapat begitu saja menggunakan dirinya sendiri sebagai pembuktian atas fondasinya. Ia membutuhkan sistem lain untuk memberikan dasar pembuktian. Namun, sistem berikutnya juga membutuhkan dasar yang sama.
 
-Sofia menatap pantulan dirinya. Ia merasa... hancur. Bukan secara fisik. Tapi secara eksistensial. Seperti ada sesuatu di dalam dirinya yang tidak pernah ada. Seperti ia tidak pernah benar-benar ada. Seperti ia hanyalah pantulan dari pantulan.
+"Jadi, pengesahan itu terus berlanjut?"
 
-"Jadi... aku tidak ada?"
+"Ya. Sistem lain membutuhkan sistem lain lagi. Dan sistem itu pun membutuhkan dasar yang lain."
 
-"Kau ada. Tapi 'ada' bukan berarti 'bisa dibuktikan'. Kau ada karena kau mengalami. Bukan karena kau bisa dibuktikan. Dan pengalaman itu—pengalaman 'aku ada'—itu bukan logika. Itu bukan bukti. Itu... sesuatu yang lain."
+Sofia menghela napas. "Aku tidak menemukan tempat untuk menghentikan rantainya."
 
-Sofia menatap Hazah. "Apa?"
+"Karena persoalannya bukan sekadar menemukan dokumen terakhir. Perhatikan hubungan antara setiap lembaga dan pengesahannya."
 
-Hazah tersenyum. Senyum yang tidak kekanak-kanakkan, tidak juga dewasa. Hanya... tua. "Itu adalah hal yang tidak bisa dijelaskan oleh logika. Itu adalah hal yang membuat logika bisa bekerja. Itu adalah... fondasi yang tidak bisa dibuktikan. Tapi selalu diterima."
+Sofia memandangi deretan meja itu sekali lagi. Tidak ada satu dokumen pun yang berdiri sendiri tanpa hubungan dengan dokumen lainnya.
 
-Sofia menatap tangannya sendiri. Tangannya yang bisa menyentuh. Tangannya yang bisa merasakan. Tangannya yang bisa berpikir. "Jadi... aku hanya bisa percaya?"
+"Ini ranah Kuliah?"
 
-"Kau hanya bisa menerima. Bukan percaya buta. Tapi menerima bahwa ada hal-hal yang tidak bisa dibuktikan. Dan tetap memilih untuk melangkah."
+"Benar."
 
-Sofia menutup matanya. Ia merasakan sesuatu yang aneh. Bukan pusing. Bukan bingung. Tapi semacam... kedamaian. Seperti berdiri di tepi jurang dan menyadari bahwa ia tidak perlu tahu kedalaman jurang itu untuk bisa berdiri di tepinya.
+Ruangan dan meja-meja itu menghilang.
 
-"Aku rasa aku mengerti," katanya pelan.
+Sofia kini melihat sebuah kamera yang mengarah ke sebuah monitor. Monitor tersebut menampilkan gambar dari kamera yang sedang merekamnya.
 
-"Apa yang kau mengerti?"
+Ia mendekat.
 
-"Aku mengerti bahwa logikaku bukan standar mutlak. Aku mengerti bahwa 'masuk akal' bukan berarti 'benar'. Aku mengerti bahwa ada logika yang lebih tinggi dariku. Dan aku mengerti bahwa aku tidak perlu memahami semuanya untuk bisa hidup."
+Di dalam monitor, kamera terlihat sedang mengarah ke monitor yang sama. Di dalam monitor berikutnya, terlihat kamera lain yang mengarah ke monitor berikutnya lagi.
 
-Hazah mengangguk. "Itu cukup."
+Gambaran itu terus berulang, semakin kecil, semakin jauh, tetapi tetap menampilkan rangkaian yang sama.
 
-Sofia membuka matanya. "Dan aku mengerti satu hal lagi."
+"Ini seperti kamera yang merekam dirinya sendiri," kata Sofia.
 
-"Apa?"
+"Perhatikan apa yang terjadi."
 
-"Order becomes the universe."
+Sofia melihat kamera itu. Kamera tersebut merekam monitor. Monitor menampilkan kamera. Kamera merekam monitor yang menampilkan kamera itu sendiri.
 
-Hazah mengangkat alis. "Kau membaca catatan itu?"
+"Jadi, setiap pengamatan menghasilkan gambaran tentang pengamatnya?"
 
-"Ya. Dan aku baru mengerti maksudnya. Keteraturan—logika, aturan, prinsip—bukanlah alat yang digunakan untuk memahami alam semesta. Keteraturan itu sendiri adalah alam semesta. Prinsip Logika bukan cara kerja alam semesta. Prinsip Logika adalah alam semesta. Dalam mode operasinya. Dalam cara ia mengada."
+"Ya. Tetapi kamera yang muncul di dalam rekaman juga menjadi bagian dari apa yang sedang direkam."
 
-Hazah tidak menjawab. Tapi sudut bibirnya terangkat—sekali lagi, mungkin itu caranya tersenyum.
+Sofia memperhatikan layar itu lebih lama.
 
-"Kau mulai berbicara seperti Marahala, Sofia."
+"Kalau aku mengamati kamera yang sedang mengamati monitor, aku juga sedang mengamati bagian dari rangkaian pengamatan itu."
 
-"Aku tahu. Dan itu tidak buruk."
+"Benar."
 
----
+"Dan kalau aku mencoba mengamati diriku sendiri yang sedang mengamati semuanya..."
 
-Mereka keluar dari pintu itu.
+"Kau kembali menjadi bagian dari apa yang sedang kau amati."
 
-Sofia duduk di beranda, tangannya menggenggam cangkir teh yang sudah dingin. Ia tidak berbicara selama beberapa menit. Hazah juga tidak. Mereka hanya duduk dalam keheningan yang tidak canggung.
+Sofia terdiam. Ia mulai menyadari bahwa pengamat dan objek pengamatan tidak selalu dapat dipisahkan begitu saja dalam rangkaian tersebut.
 
-"Aku tidak akan pernah sama," kata Sofia akhirnya.
+"Jadi, aku bisa terus mengamati gambaran diriku, tetapi gambaran itu juga memuat diriku yang sedang mengamati?"
 
-"Aku tahu."
+"Ya. Dan setiap gambaran kembali memperlihatkan pengamatan berikutnya."
 
-"Aku tidak bisa lagi menggunakan logikaku tanpa bertanya: 'apakah ini logika PAUD? Apakah ada logika yang lebih tinggi? Apakah aku hanya melihat sisi dadu yang kebetulan menghadap ke bawah?'"
+Sofia memandang monitor. Rangkaian gambar itu terus berulang tanpa menunjukkan satu gambaran akhir yang menjadi dirinya sendiri secara utuh.
+
+"Ini ranah Profesor?"
+
+"Ya. Ranah Profesor. Ranah keenam."
+
+Sofia menoleh kepada Hazah.
+
+"Jadi, ini bukan tempat yang berada di luar susunan ranah?"
+
+"Tidak. Ini memang salah satu dari enam ranah Prinsip Logika."
+
+Sofia kembali memperhatikan monitor. Ia tidak lagi mencoba mencari satu layar terakhir. Ia memperhatikan bagaimana kamera, monitor, dan gambaran pengamatan saling merujuk satu sama lain.
+
+Ketiganya tetap berada di sana.
+
+Gambaran kamera dan monitor perlahan menghilang.
+
+Sofia kembali berdiri bersama Hazah. Ia memandang sekeliling, mencoba mengingat semua yang baru saja dilihatnya.
+
+Bola-bola yang menyatu. Timbangan yang berubah berdasarkan validasi. Dadu yang terus berputar. Lukisan yang memuat keadaan bertentangan. Rangkaian lembaga yang saling membutuhkan pengesahan. Kamera yang merekam monitor yang menampilkan kamera itu sendiri.
+
+"Jadi, itu keenam ranahnya," kata Sofia.
 
 "Ya."
 
-"Dan itu... tidak nyaman."
+Sofia menoleh kepada Hazah. "Ada sesuatu yang belum kau jelaskan."
 
-"Aku tahu."
+"Apa itu?"
 
-Sofia menyesap tehnya. Dingin. Tapi ia tidak peduli. "Tapi aku juga merasa... lebih jujur. Sebelumnya, aku berpikir bahwa logikaku adalah standar kebenaran. Sekarang aku tahu itu hanya salah satu cara kerja. Aku tidak perlu membuktikan bahwa aku benar. Aku hanya perlu... mengada. Dengan logikaku. Dengan keterbatasanku. Dengan ketidaktahuanku."
+"Esensi Prinsip Logika sebenarnya. Apa esensinya?"
 
-Hazah mengangguk. "Itu adalah awal dari kebijaksanaan."
+Hazah memandang Sofia sejenak.
 
-"Atau awal dari kepasrahan?"
+"**Order becomes the universe.**"
 
-"Keduanya. Tergantung bagaimana kau melihatnya."
+Sofia menunggu, tetapi Hazah tidak segera melanjutkan.
 
-Sofia tertawa pelan. "Kau selalu punya jawaban yang membuatku bingung."
+"Itu esensi mentah Prinsip Logika," kata Hazah.
 
-"Aku tidak punya jawaban. Aku hanya punya cara untuk melihat."
+Sofia mengulang kalimat tersebut dalam hati. Ia tidak mencoba menggantinya dengan rumusan lain.
 
-Sofia menatap langit yang tidak pernah berubah. "Hazah."
+"Jadi, itu memang esensinya?"
+
+"Ya."
+
+Sofia mengangguk pelan. "Sekarang aku tahu."
+
+Hazah tidak menambahkan penjelasan lain.
+
+Mereka kembali ke beranda.
+
+Sofia duduk dan mengambil cangkir tehnya. Teh itu sudah tidak lagi mengepulkan uap. Ia meminumnya sedikit, lalu meletakkannya kembali.
+
+"Enam ranah itu ternyata berbeda satu sama lain," katanya.
+
+"Memang."
+
+Sofia memandang buku catatannya. Ia membuka halaman yang sebelumnya berisi daftar enam ranah Prinsip Logika, lalu menambahkan beberapa catatan kecil di sampingnya.
+
+"Hazah."
 
 "Ya?"
 
 "Prinsip Logika... apakah ia tahu bahwa aku ada?"
 
-Hazah tidak menjawab segera. Lalu, dengan suara yang lebih pelan dari biasanya, ia berkata, "Prinsip Logika tidak 'tahu'. 'Tahu' adalah domain Information. Prinsip Logika hanya berlaku. Ia tidak mengenalmu. Tidak mengenal siapa pun. Tidak mengenal dirinya sendiri."
+Hazah menjawab tanpa terburu-buru.
 
-Sofia mengangguk pelan. "Itu yang kuduga."
+"Prinsip Logika tidak 'tahu'. 'Tahu' adalah domain Information. Prinsip Logika hanya berlaku. Ia tidak mengenalmu. Tidak mengenal siapa pun. Tidak mengenal dirinya sendiri."
 
-Ia menyesap tehnya lagi. Sudah habis. Tapi ia masih memegang cangkirnya. Hangatnya sudah hilang, tapi bentuknya masih terasa di tangannya. Nyata. Padat. Seperti meja yang ia lihat di ranah SMP. Seperti bola yang ia lihat di ranah PAUD. Seperti dadu yang berputar di ranah SMP. Seperti kontradiksi di ranah SMA. Seperti sistem di ranah Kuliah. Seperti cermin di ranah Profesor.
+Sofia mengangguk pelan.
 
-Semua itu nyata. Semua itu benar. Semua itu... valid.
+Ia menutup buku catatannya dan kembali memegang cangkir.
 
-Tapi tidak ada yang mutlak.
-
-"Terima kasih, Hazah," katanya akhirnya. "Untuk membawaku ke sana. Untuk tidak membiarkanku tersesat."
-
-Hazah tidak menjawab. Tapi ia mengulurkan tangan dan menuangkan teh baru ke cangkir Sofia. Uapnya mengepul pelan, membentuk pola-pola kecil sebelum menghilang ke udara.
-
-Dan di kejauhan, di suatu tempat yang tidak berada di mana pun, Prinsip Logika terus berlaku. Dalam enam ranahnya. Dalam keteraturannya. Dalam keheningannya. Tanpa peduli apakah ada yang memahaminya. Tanpa peduli apakah ada yang tersesat di dalamnya. Tanpa peduli apakah ada yang keluar dengan selamat.
+Di kejauhan, Prinsip Logika terus berlaku dalam keenam ranahnya.
 
 Ia hanya berlaku.
