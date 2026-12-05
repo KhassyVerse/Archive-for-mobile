@@ -1,4 +1,4 @@
-## Arc 1: Awal Kejanggalan
+# Arc 1: Awal Kejanggalan
 
 Lolous melintasi dunia tanpa tujuan tetap.
 
@@ -272,7 +272,7 @@ Beberapa saat berlalu.
 
 Lalu Lolous bangkit. Ia melangkah pergi, meninggalkan taman, tanpa menoleh ke belakang.
 
-## Arc 2: Yang Diterima dan Yang Tidak
+# Arc 2: Yang Diterima dan Yang Tidak
 
 Lolous duduk di bangku taman itu lebih lama dari yang ia sadari.
 
@@ -474,7 +474,7 @@ Ia ingin anak-anak itu berhenti menangis. Ia ingin akar-akar itu berhenti meramb
 
 Tapi sekarang, sebagian dari mereka mati. Sebagian hidup, tapi menangis.
 
-## Arc 3: Celah
+# Arc 3: Celah
 
 Lolous duduk di tempat yang tidak ia sebutkan namanya.
 
