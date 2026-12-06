@@ -1,12 +1,4 @@
-# Agent Personal Entityʼs
-
-# sebagai Derajat Keterdefinisian
-
-# Personal: Kajian Ontologis–
-
-# Naratif atas Ranah dalam
-
-# Khassy verse
+# Agent Personal Entity dalam Khassy verse
 
 Abstrak
 
