@@ -32,7 +32,7 @@ Suclis adalah *termination condition*. Ia membekukan progresi transendensi. Ia b
 
 ## 2. Kondisi Dunia Kemungkinan
 
-**Aksioma 1 (Struktur Modal All Noumena Worlds).**
+**Aksioma 1 (Struktur All Noumena Worlds).**
 
 All Noumena Worlds adalah struktur
 
@@ -43,16 +43,16 @@ $$
 dengan ketentuan sebagai berikut:
 
 1. \(P,I,U,N\) adalah empat himpunan dunia yang **saling lepas**. Tidak ada dunia yang sekaligus menjadi anggota dua kategori. Sebuah dunia possible bukan dunia impossible; sebuah dunia unexpected bukan dunia never imagined before.
-2. Masing-masing dari \(P,I,U,N\) bersifat **tak hingga**. Rantai \(P\to I\to U\to N\) **bukan** berarti hanya ada empat dunia, dan **bukan** berarti ada empat lapis kosong yang diberi nama megah. Yang ada adalah **empat kategori modal tak hingga**, masing-masing berisi dunia-dunia dengan status keterbacaan yang berbeda.
-3. \(f:P\to I\), \(g:I\to U\), dan \(h:U\to N\) adalah **korespondensi modal total**. Setiap dunia di \(P\) memiliki pasangan korespondensi di \(I\) melalui \(f\); setiap dunia di \(I\) memiliki pasangan di \(U\) melalui \(g\); setiap dunia di \(U\) memiliki pasangan di \(N\) melalui \(h\). Korespondensi ini **bukan relasi kausal**, **bukan relasi identitas**, dan **bukan hubungan versi alternatif**. Ia mengikat status modal, bukan nasib individu.
-4. Notasi \((P,I,U,N;f,g,h)\) adalah **peta modal**, bukan daftar isi dunia. Ia menyatakan jenis, batas, dan relasi keterbacaan antarkategori. Isi setiap dunia tidak direduksi menjadi notasi; notasi hanya menjelaskan mengapa dunia-dunia itu tidak dapat diperlakukan sebagai satu jenis realitas yang sama.
+2. Masing-masing dari \(P,I,U,N\) bersifat **tak hingga**. Rantai \(P\to I\to U\to N\) **bukan** berarti hanya ada empat dunia, dan **bukan** berarti ada empat lapis kosong yang diberi nama megah. Yang ada adalah **empat kategori tak hingga**, masing-masing berisi dunia-dunia dengan status keterbacaan yang berbeda.
+3. \(f:P\to I\), \(g:I\to U\), dan \(h:U\to N\) adalah **korespondensi total**. Setiap dunia di \(P\) memiliki pasangan korespondensi di \(I\) melalui \(f\); setiap dunia di \(I\) memiliki pasangan di \(U\) melalui \(g\); setiap dunia di \(U\) memiliki pasangan di \(N\) melalui \(h\). Korespondensi ini **bukan relasi kausal**, **bukan relasi identitas**, dan **bukan hubungan versi alternatif**. Ia mengikat status , bukan nasib individu.
+4. Notasi \((P,I,U,N;f,g,h)\) adalah **peta**, bukan daftar isi dunia. Ia menyatakan jenis, batas, dan relasi keterbacaan antarkategori. Isi setiap dunia tidak direduksi menjadi notasi; notasi hanya menjelaskan mengapa dunia-dunia itu tidak dapat diperlakukan sebagai satu jenis realitas yang sama.
 5. Rantai
 
 $$
 P \to I \to U \to N
 $$
 
-adalah rantai **korespondensi modal**, bukan tangga kekuatan dan bukan hierarki ruang. \(N\) tidak “lebih kuat” dari \(U\) dalam pengertian tiering sederhana; \(N\) adalah kategori dunia yang **tidak dapat dibaca dengan kerangka logika \(U\)**, sebagaimana \(U\) tidak dapat dibaca sepenuhnya dengan kerangka \(P\).
+adalah rantai **korespondensi **, bukan tangga kekuatan dan bukan hierarki ruang. \(N\) tidak “lebih kuat” dari \(U\) dalam pengertian tiering sederhana; \(N\) adalah kategori dunia yang **tidak dapat dibaca dengan kerangka logika \(U\)**, sebagaimana \(U\) tidak dapat dibaca sepenuhnya dengan kerangka \(P\).
 
 **Penjelasan Aksioma 1.**
 
@@ -62,7 +62,7 @@ adalah rantai **korespondensi modal**, bukan tangga kekuatan dan bukan hierarki 
 
 **b. \(I\) — Impossible Worlds.**
 
-\(I\) berisi dunia-dunia yang kontradiksinya bersifat internal. Ini bukan sekadar dunia dengan hukum fisika berbeda—dunia dengan gravitasi terbalik masih possible bagi dirinya sendiri. Dunia di \(I\) adalah dunia tempat pernyataan seperti “\(A=A\)” dan “\(A=\text{bukan }A\)” dapat berlaku bersamaan tanpa sistemnya runtuh. Karena itu, \(I\) tidak dapat direduksi menjadi \(P\), dan entitas dari \(P\) yang masuk ke \(I\) tanpa translasi modal akan mengalami dekohesi identitas.
+\(I\) berisi dunia-dunia yang kontradiksinya bersifat internal. Ini bukan sekadar dunia dengan hukum fisika berbeda—dunia dengan gravitasi terbalik masih possible bagi dirinya sendiri. Dunia di \(I\) adalah dunia tempat pernyataan seperti “\(A=A\)” dan “\(A=\text{bukan }A\)” dapat berlaku bersamaan tanpa sistemnya runtuh. Karena itu, \(I\) tidak dapat direduksi menjadi \(P\), dan entitas dari \(P\) yang masuk ke \(I\) tanpa translasi  akan mengalami dekohesi identitas.
 
 **c. \(U\) — Unexpected Worlds.**
 
@@ -74,17 +74,17 @@ adalah rantai **korespondensi modal**, bukan tangga kekuatan dan bukan hierarki 
 
 **e. Konsekuensi rantai \(P\to I\to U\to N\).**
 
-Rantai ini tidak mengatakan bahwa \(N\) adalah “lantai tertinggi”. Ia mengatakan bahwa setiap kategori memiliki **mode keterbacaan** yang berbeda. Perpindahan dari \(P\) ke \(I\), dari \(I\) ke \(U\), atau dari \(U\) ke \(N\) bukan perpindahan spasial biasa. Itu adalah **translasi modal**: entitas harus kehilangan sebagian kerangka identitas, kausalitas, atau imajinasi yang membentuknya. Karena itu, tidak semua entitas dapat melewati rantai ini tanpa hancur.
+Rantai ini tidak mengatakan bahwa \(N\) adalah “lantai tertinggi”. Ia mengatakan bahwa setiap kategori memiliki **mode keterbacaan** yang berbeda. Perpindahan dari \(P\) ke \(I\), dari \(I\) ke \(U\), atau dari \(U\) ke \(N\) bukan perpindahan spasial biasa. Itu adalah **translasi **: entitas harus kehilangan sebagian kerangka identitas, kausalitas, atau imajinasi yang membentuknya. Karena itu, tidak semua entitas dapat melewati rantai ini tanpa hancur.
 
 ---
 
 **Aksioma 2 (Populasi Mandiri).**
 
-Setiap dunia di \(P,I,U,N\) memiliki populasi makhluk hidupnya sendiri. Individu di satu dunia berbeda dari individu di dunia lain. Mereka **bukan counterpart**, **bukan versi alternatif**, dan **bukan salinan identitas** dari individu di dunia lain. Korespondensi modal melalui \(f,g,h\) tidak menyatukan identitas mereka; ia hanya menghubungkan status modal dunianya.
+Setiap dunia di \(P,I,U,N\) memiliki populasi makhluk hidupnya sendiri. Individu di satu dunia berbeda dari individu di dunia lain. Mereka **bukan counterpart**, **bukan versi alternatif**, dan **bukan salinan identitas** dari individu di dunia lain. Korespondensi  melalui \(f,g,h\) tidak menyatukan identitas mereka; ia hanya menghubungkan status  dunianya.
 
-**Aksioma 3 (Perpindahan sebagai Translasi Modal).**
+**Aksioma 3 (Perpindahan sebagai Translasi ).**
 
-Entitas dapat berpindah antardunia melalui mekanisme tertentu—misalnya menembus kaca—tetapi mekanisme itu tidak mengubah hakikat ontologis hubungan antardunia. Perpindahan bukan sekadar “membuka portal”; ia menuntut entitas beradaptasi dengan kerangka modal dunia tujuan. Dunia-dunia di \(P,I,U,N\) tetap berbeda secara identitas, dan perpindahan tidak menjadikan mereka satu dunia yang sama.
+Entitas dapat berpindah antardunia melalui mekanisme tertentu—misalnya menembus kaca—tetapi mekanisme itu tidak mengubah hakikat ontologis hubungan antardunia. Perpindahan bukan sekadar “membuka portal”; ia menuntut entitas beradaptasi dengan kerangka  dunia tujuan. Dunia-dunia di \(P,I,U,N\) tetap berbeda secara identitas, dan perpindahan tidak menjadikan mereka satu dunia yang sama.
 
 ---
 
@@ -104,7 +104,7 @@ Entitas dapat berpindah antardunia melalui mekanisme tertentu—misalnya menembu
 
 **Aksioma 3 (Geometri Minoritas):** Geometri Euclid hanyalah kasus langka. Geometri hiperbolik dan bola adalah norma. Bentuk ruang bersifat relatif. Ketika kausalitas bisa dibalik dan dimensi saling mempengaruhi, dua pernyataan yang bertentangan bisa berlaku bersamaan tanpa menghancurkan sistem. Realitas telah berpindah ke Kondisi Koeksistensi Logika.
 
-## 5. Kondisi Koeksistensi Logikaku
+## 5. Kondisi Koeksistensi Logika
 
 **Aksioma 1 (Kontradiksi sebagai Fitur):** Pernyataan “A = A” dan “A = bukan A” bisa berlaku bersamaan tanpa menghancurkan sistem. Kontradiksi bukan bug, melainkan fitur.
 
@@ -334,33 +334,27 @@ Halaman-halaman buku di sini bergerak sendiri, kata-kata muncul dari ketiadaan, 
 
 ---
 
-# BLOK 7: KLUSTER NARATIF TERTUTUP (Khannir & 4 Anak)
+# BLOK 7: KLUSTER NARATIF (Khannir)
 
-## 16. Khannir (Vessel)
+## 16. Khannir (Nama Kluster)
 
-**Aksioma 1 (Wadah Pasif):**
-
-Ia tidak bertindak, tetapi keempat isinya (Dreamverse, Game, Flower Plant, Homarun) tidak bisa eksis tanpa ia sebagai wadahnya. Khannir adalah wadah yang pasif. Ia tidak mengatur, tidak memerintah, tidak menciptakan. Ia hanya menyediakan ruang ontologis bagi keempat anaknya. Tanpa Khannir, keempatnya tidak punya tempat.
-
-**Aksioma 2 (Translator Internal):**
-
-Jika sebuah konsep dari luar masuk ke Khannir, ia akan diterjemahkan ke dalam bahasa salah satu dari 4 isinya secara otomatis. Khannir adalah penerjemah. Apa pun yang masuk akan diubah menjadi narasi yang sesuai dengan salah satu dari empat mode. Ini membuat Khannir menjadi filter naratif.
+Khannir hanyalah nama panggilan kolektif untuk tiga entitas di blok ini: The Game, The Flower Plant, dan Homarun. Ia bukan wadah, bukan penerjemah, dan bukan entitas yang bertindak. Ia tidak punya aksioma, tidak punya fungsi, dan tidak menjadi syarat keberadaan ketiganya. Ketiga entitas ini berdiri sendiri, dan tanpa nama Khannir pun tidak ada yang berubah pada mereka.
 
 ---
 
-## 17. Dreamsverse
+## 17. The Game (unclassified)
 
-**Aksioma 1 (Kolektif Tak Sadar):**
+**Aksioma 1 (Aturan Tersembunyi):**
 
-Realitas di sini dibentuk oleh mimpi dan mimpi buruk semua penghuninya. Jika cukup banyak yang memimpikan monster, monster itu akan muncul secara fisik. Dreamsverse adalah realitas yang dibentuk oleh ketidaksadaran kolektif. Mimpi bukan sekadar mental, tapi materi. Ini membuat realitas menjadi sangat labil.
+Ada aturan, tetapi aturan itu tidak pernah tertulis dan berubah setiap kali seseorang mendekati kebenarannya. The Game tidak punya rulebook. Aturan hanya ada dalam praktik. Setiap kali kau mendekati kebenaran, aturan berubah. Ini membuat permainan menjadi tidak bisa dikuasai.
 
-**Aksioma 2 (Kabut Ingatan):**
+**Aksioma 2 (Gerakan adalah Tebakan):**
 
-Penghuni di sini tidak pernah yakin apakah mereka sedang terjaga atau bermimpi, dan keraguan itu adalah bahan bakar realitas. Keraguan adalah energi. Semakin ragu, semakin kuat realitas mimpi. Ini menciptakan lingkaran umpan balik yang tidak pernah stabil.
+Setiap langkah makhluk di sini adalah taruhan. Tidak ada "langkah yang benar" secara inheren; yang ada hanyalah "langkah yang tidak langsung kalah". The Game tidak memberi jaminan. Kau hanya bisa menebak. Setiap keputusan adalah risiko. Tidak ada strategi yang pasti.
 
-**Aksioma 3 (Logika Mimpi):**
+**Aksioma 3 (Unclassified = Tidak Ada Akhir):**
 
-Hukum fisika digantikan oleh “logika mimpi”—sesuatu bisa melayang jika kau percaya cukup keras, tapi bisa jatuh jika kau ragu. Logika mimpi adalah logika yang bergantung pada keyakinan. Tidak ada hukum objektif. Semua subjektif. Dreamsverse adalah domain di mana keyakinan menjadi hukum.
+Karena aturannya tidak pernah diklasifikasikan, permainan ini secara teoritis berlangsung selamanya. The Game tidak punya kondisi menang. Tidak ada akhir. Ia berjalan terus karena tidak ada klasifikasi yang bisa menghentikannya. Ini adalah permainan abadi.
 
 ---
 
@@ -418,7 +412,7 @@ Ketika sesuatu mencapai “home”, ia berhenti eksis. Ini adalah antitesis dari
 
 **Aksioma 1 (Cakupan Logika):**
 
-Ia tidak lebih besar secara fisik; ia lebih luas secara logis. Setiap aksioma dari Universe sampai Khannir adalah anak kalimat dalam buku aturannya. The Island of Everything adalah wadah logis. Ia tidak mengungguli secara ukuran, tapi secara cakupan logika. Semua aturan di bawahnya adalah bagian dari aturannya.
+Ia tidak lebih besar secara fisik; ia lebih luas secara logis. Setiap aksioma dari Prisma sampai kluster Khannir (The Game, The Flower Plant, dan Homarun) adalah anak kalimat dalam buku aturannya. The Island of Everything adalah wadah logis. Ia tidak mengungguli secara ukuran, tapi secara cakupan logika. Semua aturan di bawahnya adalah bagian dari aturannya.
 
 **Aksioma 2 (Batas Tertutup):**
 
@@ -442,7 +436,7 @@ Di sinilah tempat “masuk” dan “keluar” menjadi kabur. Sebuah konsep mung
 
 ---
 
-# BLOK 9: EKOSISTEM BEBAN & METAFORA (Greenland, Seashore, Sea)
+# BLOK 9: The Ecosystem (Greenland,Seashore, Sea)
 
 ## 23. The Greenland
 
@@ -460,19 +454,19 @@ Tidak ada peta yang cukup detail. Jika kau mencoba menggambarkannya, deskripsimu
 
 ---
 
-## 24. The Seashore
+## 24. Seashore
 
 **Aksioma 1 (Zona Tumbukan):**
 
-Ini adalah tempat di mana daratan Greenland yang statis bertemu dengan lautan The Sea yang dinamis. Terjadi abrasi ontologis. The Seashore adalah zona konflik. Dua mode operasi bertabrakan. Tidak ada yang menang. Keduanya saling mengikis.
+Ini adalah tempat di mana daratan Greenland yang statis bertemu dengan lautan The Sea yang dinamis. Terjadi abrasi ontologis. Seashore adalah zona konflik. Dua mode operasi bertabrakan. Tidak ada yang menang. Keduanya saling mengikis.
 
 **Aksioma 2 (Pencetak Metafora):**
 
-Di sinilah metafora lahir. Benturan antara beban dan cairan memercikkan “makna-makna baru” yang kemudian jatuh ke The Sea. The Seashore adalah pabrik metafora. Setiap tumbukan menghasilkan makna baru. Metafora tidak diciptakan, tapi dihasilkan dari konflik.
+Di sinilah metafora lahir. Benturan antara beban dan cairan memercikkan “makna-makna baru” yang kemudian jatuh ke The Sea. Seashore adalah pabrik metafora. Setiap tumbukan menghasilkan makna baru. Metafora tidak diciptakan, tapi dihasilkan dari konflik.
 
 **Aksioma 3 (Transisi):**
 
-Tidak ada yang bisa tinggal di sini lama. Kau akan terdorong ke Greenland atau terseret ke The Sea. The Seashore adalah zona transit. Tidak ada yang menetap. Semua mengalir.
+Tidak ada yang bisa tinggal di sini lama. Kau akan terdorong ke Greenland atau terseret ke The Sea. Seashore adalah zona transit. Tidak ada yang menetap. Semua mengalir.
 
 ---
 
