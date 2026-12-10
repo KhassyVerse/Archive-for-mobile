@@ -55,7 +55,7 @@ Semesta dalam fiksi ini tidak memiliki awal dan akhir sehingga sulit menyatakan 
 
 Alam semesta tanpa awal dan akhir diambil karena, jika alam semesta memiliki awal, tidak dapat dipungkiri tubuh para Hukum tidak akan pernah bisa bergerak. Dengan poin tanpa awal dan akhir, penulis fiksi dapat menunjukkan bahwa dibutuhkan ratusan ribu, bahkan tak terbatas, peradaban yang jatuh dan bangun setiap saat.
 
-**Kedua,** terdapat penambahan fitur **Memorial Coping** dan **Create Skills**. Tubuh para Hukum dapat bergerak karena makhluk telah berpikir kritis. Tanpa kedua fitur ini, pemikiran yang telah terkumpul tidak akan bertahan lama: setelah satu tangan bergerak, tangan itu tidak akan bergerak lagi. Karena itu terdapat empat karakter legenda yang pernah membuat dua fungsi (*skill*) tersebut.
+**Kedua,** terdapat penambahan fitur **Create Skills**. Tubuh para Perwujudan Prinsip dapat bergerak karena makhluk telah berpikir kritis. Tanpa fitur ini, pemikiran yang telah terkumpul tidak akan bertahan lama: setelah satu tangan bergerak, tangan itu tidak akan bergerak lagi. Karena itu terdapat empat karakter legenda yang pernah membuat fungsi *skill*.
 
 - **Memorial Coping** dipikirkan oleh tiga karakter dari peradaban yang sangat lama, mungkin lebih tua daripada alam semesta di dunia nyata. Fungsinya ada dua: menyimpan ingatan dan menumpuk ingatan lama dengan yang baru.
 - **Create Skills** memiliki satu fungsi: membentuk fungsi baru dan menyambungkannya dengan fungsi berikutnya. Konsepnya mirip *skill* bercabang, yaitu satu fungsi menggerakkan fungsi lain.
