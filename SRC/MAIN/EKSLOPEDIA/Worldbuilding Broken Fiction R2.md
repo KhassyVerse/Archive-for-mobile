@@ -540,7 +540,7 @@ Pada ranah Kosmografi, makhluk hidup terlihat sebagai poin dan lingkungan sebaga
 
 Prinsip Matematika memiliki delapan susunan ranah. Susunannya menggunakan simbol dan konsep matematika, sehingga nama tingkat saja tidak cukup untuk menjelaskan perbedaannya.
 
-1. $+, -, \times, \div, =, \sqrt{\phantom{x}}$
+1. $+, -, \times, \div, =, \sqrt{\ }$
 2. $x, y, \neq, \leq, \geq, \sum$
 3. $\angle, \triangle, \pi, \perp, \parallel, \sin, \cos$
 4. $\lim, \infty, \frac{dy}{dx}, \int, \partial, \nabla$
