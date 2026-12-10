@@ -540,14 +540,14 @@ Pada ranah Kosmografi, makhluk hidup terlihat sebagai poin dan lingkungan sebaga
 
 Prinsip Matematika memiliki delapan susunan ranah. Susunannya menggunakan simbol dan konsep matematika, sehingga nama tingkat saja tidak cukup untuk menjelaskan perbedaannya.
 
-1. $+, -, \times, \div, =, \sqrt{}$
+1. $+, -, \times, \div, =, \sqrt{\phantom{x}}$
 2. $x, y, \neq, \leq, \geq, \sum$
 3. $\angle, \triangle, \pi, \perp, \parallel, \sin, \cos$
 4. $\lim, \infty, \frac{dy}{dx}, \int, \partial, \nabla$
-5. $P(A), \mathbb{E}, \operatorname{Var}, n!, \binom{n}{k}, \mu, \sigma$
+5. $P(A), \mathbb{E}, \mathrm{Var}, n!, \binom{n}{k}, \mu, \sigma$
 6. $\mathbb{Z}, \mathbb{Q}, \mathbb{R}, \mathbb{C}, \cong, \otimes, \mathbb{F}_q$
 7. $\forall, \exists, \neg, \subseteq, \varnothing, \pi_1, H_n$
-8. $\mathcal{C}, \operatorname{Hom}, \varprojlim, \varinjlim, \aleph_\alpha, \beth_\alpha, \Vdash$
+8. $\mathcal{C}, \mathrm{Hom}, \varprojlim, \varinjlim, \aleph_\alpha, \beth_\alpha, \Vdash$
 
 Matematika, Biologi, Kimia, dan Fisika berada dalam cakupan domain Prinsip Pengetahuan. Satu Prinsip dapat menampung beberapa jenis ranah yang berbeda.
 
