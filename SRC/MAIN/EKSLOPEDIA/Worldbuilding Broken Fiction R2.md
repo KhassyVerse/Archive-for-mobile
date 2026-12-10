@@ -86,14 +86,6 @@ Ketiga simbol tersebut menandai tahapan prosedural:
 
 Jika karakter kembali ke ranah biasa setelah pengurangan deskripsi tetapi simbol tersebut tidak muncul, hal itu menandakan bahwa argumen kejanggalannya tidak diterima.
 
-### 1.8. Usulan Pengembangan Fungsi Hukum
-
-Terdapat kemungkinan pengembangan fungsi Skills agar manusia dapat menciptakan fungsi baru yang menyediakan fitur peninjauan dan pengujian. Dengan fitur tersebut, jaringan hukum dapat menguji logika suatu perubahan sebelum menetapkannya sebagai kejadian.
-
-Pengembangan tersebut masih berupa kemungkinan. Bahkan perubahan sederhana, seperti mengganti warna langit, telah dianggap sebagai pencapaian besar dalam kondisi dunia yang berlaku.
-
----
-
 ## **2. Agent Personal Entity dan Perbedaan Ranah**
 
 ### 2.1. Agent Personal Entity (APE)
