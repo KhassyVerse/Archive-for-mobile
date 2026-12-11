@@ -358,23 +358,7 @@ Karena aturannya tidak pernah diklasifikasikan, permainan ini secara teoritis be
 
 ---
 
-## 18. The Game (unclassified)
-
-**Aksioma 1 (Aturan Tersembunyi):**
-
-Ada aturan, tetapi aturan itu tidak pernah tertulis dan berubah setiap kali seseorang mendekati kebenarannya. The Game tidak punya rulebook. Aturan hanya ada dalam praktik. Setiap kali kau mendekati kebenaran, aturan berubah. Ini membuat permainan menjadi tidak bisa dikuasai.
-
-**Aksioma 2 (Gerakan adalah Tebakan):**
-
-Setiap langkah makhluk di sini adalah taruhan. Tidak ada “langkah yang benar” secara inheren; yang ada hanyalah “langkah yang tidak langsung kalah”. The Game tidak memberi jaminan. Kau hanya bisa menebak. Setiap keputusan adalah risiko. Tidak ada strategi yang pasti.
-
-**Aksioma 3 (Unclassified = Tidak Ada Akhir):**
-
-Karena aturannya tidak pernah diklasifikasikan, permainan ini secara teoritis berlangsung selamanya. The Game tidak punya kondisi menang. Tidak ada akhir. Ia berjalan terus karena tidak ada klasifikasi yang bisa menghentikannya. Ini adalah permainan abadi.
-
----
-
-## 19. The Flower Plant
+## 18. The Flower Plant
 
 **Aksioma 1 (Siklus Organik):**
 
@@ -390,7 +374,7 @@ Logika di sini akan bermutasi jika ada ancaman, seperti tanaman yang beradaptasi
 
 ---
 
-## 20. Homarun
+## 19. Homarun
 
 **Aksioma 1 (Lintasan Lurus):**
 
@@ -408,7 +392,7 @@ Ketika sesuatu mencapai “home”, ia berhenti eksis. Ini adalah antitesis dari
 
 # BLOK 8: PENAMPUNG LOGIKA (Pulau & Pinggirannya)
 
-## 21. The Island of Everything
+## 20. The Island of Everything
 
 **Aksioma 1 (Cakupan Logika):**
 
@@ -424,7 +408,7 @@ Jika kau bertanya “di mana Island berada?”, jawabannya adalah “di dalam di
 
 ---
 
-## 22. The Outer Isles
+## 21. The Outer Isles
 
 **Aksioma 1 (Zona Abrasi):**
 
@@ -438,7 +422,7 @@ Di sinilah tempat “masuk” dan “keluar” menjadi kabur. Sebuah konsep mung
 
 # BLOK 9: The Ecosystem (Greenland,Seashore, Sea)
 
-## 23. The Greenland
+## 22. The Greenland
 
 **Aksioma 1 (Beban Absolut):**
 
@@ -454,7 +438,7 @@ Tidak ada peta yang cukup detail. Jika kau mencoba menggambarkannya, deskripsimu
 
 ---
 
-## 24. Seashore
+## 23. Seashore
 
 **Aksioma 1 (Zona Tumbukan):**
 
@@ -470,7 +454,7 @@ Tidak ada yang bisa tinggal di sini lama. Kau akan terdorong ke Greenland atau t
 
 ---
 
-## 25. The Sea
+## 24. The Sea
 
 **Aksioma 1 (Metafora adalah Substansi):**
 
@@ -488,7 +472,7 @@ Tidak peduli seberapa absurd logika buatanmu, The Sea akan menampungnya, menguba
 
 # BLOK 10: FONDASI BAWAH TANAH (Negatif Layering)
 
-## 26. Negatif layering (The Dungeon)
+## 25. Negatif layering (The Dungeon)
 
 **Aksioma 1 (Gravitasi Bawah):**
 
