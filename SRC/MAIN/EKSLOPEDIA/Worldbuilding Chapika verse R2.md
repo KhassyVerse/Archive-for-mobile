@@ -524,8 +524,6 @@ Susunan ranah Prinsip Logika terdiri atas enam tingkat:
 
 Ranah Logika menggambarkan cara berpikir, dari pemikiran sederhana hingga pemikiran yang sangat kompleks.
 
-Dominan Kontrol Lolous menggunakan logika ranah PAUD dalam pembahasan yang tersedia. Karena itu, pola perhitungannya digambarkan sebagai pengulangan operasi sederhana, seperti 2 × 2 × 2 dan seterusnya. Jika kemampuan tersebut menggunakan logika ranah Profesor, kompleksitasnya akan meningkat.
-
 ### 7.3. Ranah Prinsip Perang
 
 Susunan ranah Prinsip Perang terdiri atas:
@@ -549,7 +547,11 @@ Prinsip Matematika memiliki delapan susunan ranah. Susunannya menggunakan simbol
 7. $\forall, \exists, \neg, \subseteq, \varnothing, \pi_1, H_n$
 8. $\mathcal{C}, \mathrm{Hom}, \varprojlim, \varinjlim, \aleph_\alpha, \beth_\alpha, \Vdash$
 
+atau kita bisa menyebutnya level 1, level 2, level 3, hingga level 8.
+
 Matematika, Biologi, Kimia, dan Fisika berada dalam cakupan domain Prinsip Pengetahuan. Satu Prinsip dapat menampung beberapa jenis ranah yang berbeda.
+
+Dominan Kontrol Lolous menggunakan logika level 1 dalam pembahasan yang tersedia. Karena itu, pola perhitungannya digambarkan sebagai pengulangan operasi sederhana, seperti 2 × 2 × 2 dan seterusnya. Jika kemampuan tersebut menggunakan logika ranah Profesor, kompleksitasnya akan meningkat.
 
 ### 7.5. Tidak Ada Keteraturan Tunggal Antarranah
 
