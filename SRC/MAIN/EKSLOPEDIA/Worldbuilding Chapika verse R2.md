@@ -1,4 +1,4 @@
-# **Dokumentasi Worldbuilding Broken Fiction**
+# **Dokumentasi Worldbuilding Chapika verse**
 
 ## **1. Prinsip, Hukum, dan Struktur Metafisik**
 
@@ -98,7 +98,7 @@ Definisi operasional APE pernah dinyatakan belum memiliki paper khusus. Namun, s
 
 ### 2.2. Perbedaan Ranah dan Layering Reality
 
-Broken Fiction tidak menggunakan **layering reality** sebagai struktur utama untuk menjelaskan perbedaan keberadaan. Sistemnya menggunakan perbedaan ranah.
+Chapika verse tidak menggunakan **layering reality** sebagai struktur utama untuk menjelaskan perbedaan keberadaan. Sistemnya menggunakan perbedaan ranah.
 
 - **Layering** mengondisikan tempat yang lebih tinggi.
 - **Ranah** mengondisikan perbedaan kondisi yang dimiliki.
@@ -396,9 +396,9 @@ The Hero bersikap baik kepada anak-anak. Tidak ada mekanisme yang membuat anak d
 
 Tidak terdapat entitas Aspek Harapan orang dewasa dalam keterangan yang tersedia. Domain harapan yang dimaksud secara khusus berkaitan dengan anak-anak.
 
-### 5.6. Karakteristik Anak-anak dalam Broken Fiction
+### 5.6. Karakteristik Anak-anak dalam Chapika verse
 
-Anak-anak dalam Broken Fiction tidak harus memiliki sifat yang sama dengan anak-anak di dunia nyata atau dalam fiksi lain. Karakteristik mereka mencakup beberapa sifat yang menjadi bagian penting dari cara mereka memahami dunia.
+Anak-anak dalam Chapika verse tidak harus memiliki sifat yang sama dengan anak-anak di dunia nyata atau dalam fiksi lain. Karakteristik mereka mencakup beberapa sifat yang menjadi bagian penting dari cara mereka memahami dunia.
 
 - **Rasa takjub yang tidak terbatas:** dunia merupakan keajaiban bagi mereka. Hal sederhana seperti semut yang berbaris, gelembung sabun yang melayang, atau hujan yang turun dapat memunculkan kegembiraan dan rasa ingin tahu mendalam.
 - **Kepercayaan menyeluruh:** mereka dapat mempercayai seseorang secara penuh dan menerima janji atau perkataan tanpa kecurigaan yang rumit.
@@ -557,7 +557,7 @@ Dominan Kontrol Lolous menggunakan logika level 1 dalam pembahasan yang tersedia
 
 Setiap Prinsip memiliki paradigma dan susunan ranah masing-masing. Prinsip Teknologi memiliki tiga ranah, Prinsip Logika memiliki enam ranah, Prinsip Perang memiliki empat ranah, dan Prinsip Matematika memiliki delapan ranah.
 
-Tidak ada satu sistem internal yang harmonis atau menjadi ukuran tunggal bagi seluruh ranah. Broken Fiction tidak memiliki keteraturan mutlak atau tunggal yang menyatukan seluruh paradigma tersebut.
+Tidak ada satu sistem internal yang harmonis atau menjadi ukuran tunggal bagi seluruh ranah. Chapika verse tidak memiliki keteraturan mutlak atau tunggal yang menyatukan seluruh paradigma tersebut.
 
 ---
 
@@ -565,7 +565,7 @@ Tidak ada satu sistem internal yang harmonis atau menjadi ukuran tunggal bagi se
 
 ### 8.1. Empat Kosmologi Independen
 
-Broken Fiction memiliki empat kosmologi. Keempatnya berada dalam satu karya fiksi, tetapi bersifat independen satu sama lain.
+Chapika verse memiliki empat kosmologi. Keempatnya berada dalam satu karya fiksi, tetapi bersifat independen satu sama lain.
 
 Hubungan tersebut dapat dianalogikan seperti empat buku yang berada pada rak yang sama, tetapi tidak saling mengenal atau terhubung sebagai satu dunia.
 
@@ -605,17 +605,17 @@ Prinsip, Perwujudan Prinsip, Perwujudan Aspek, Titan, The Author, dan entitas la
 
 ### 9.3. Keterbatasan Sistem Tier Konvensional
 
-Sistem tier konvensional dapat menghasilkan ketidaksesuaian ketika diterapkan pada Broken Fiction. Perbedaan ranah bukan layering reality, dan kenaikan status tidak otomatis berarti perpindahan ranah.
+Sistem tier konvensional dapat menghasilkan ketidaksesuaian ketika diterapkan pada Chapika verse. Perbedaan ranah bukan layering reality, dan kenaikan status tidak otomatis berarti perpindahan ranah.
 
 ### 9.4. Skala Dominan Kontrol dan Kosmologi
 
 Dominan Kontrol Lolous dan All Power dapat memiliki percabangan kemampuan tanpa batas, tetapi hal tersebut tidak otomatis membuat keduanya mencapai ranah puncak Prinsip.
 
-Dalam hitungan kasar, Dominan Kontrol hanya mampu menggetarkan bagian paling bawah dari ranah Prinsip Perang. Perbandingan ini juga tidak dapat diterjemahkan menjadi jumlah layering karena Broken Fiction menggunakan perbedaan ranah.
+Dalam hitungan kasar, Dominan Kontrol hanya mampu menggetarkan bagian paling bawah dari ranah Prinsip Perang. Perbandingan ini juga tidak dapat diterjemahkan menjadi jumlah layering karena Chapika verse menggunakan perbedaan ranah.
 
 ### 9.5. Penolakan terhadap Entitas Sumber Segala Sesuatu
 
-Broken Fiction tidak menetapkan entitas yang menjadi sumber segala esensi Prinsip. The Axioma, yang memiliki peran sebagai aturan keterbacaan, juga tidak memiliki sifat ketuhanan atau kepribadian personal.
+Chapika verse tidak menetapkan entitas yang menjadi sumber segala esensi Prinsip. The Axioma, yang memiliki peran sebagai aturan keterbacaan, juga tidak memiliki sifat ketuhanan atau kepribadian personal.
 
 Keberadaan entitas kuat, Prinsip, Perwujudan Prinsip, Perwujudan Aspek, Titan, dan The Axioma tidak berarti fiksi ini memiliki satu entitas personal yang menjadi sumber segala sesuatu.
 
@@ -690,7 +690,7 @@ HamaH kemudian menganggap bahwa manusia yang mencari ujung dunia seharusnya siap
 
 ### 10.3. The Dirty Mirror
 
-The Dirty Mirror merupakan entitas yang memiliki peran menyerupai makhluk halus atau hantu dalam Broken Fiction.
+The Dirty Mirror merupakan entitas yang memiliki peran menyerupai makhluk halus atau hantu dalam Chapika verse.
 
 Asal-usulnya tidak menentu. Kemunculannya berkaitan dengan kebencian, iri hati, dengki, dan sifat-sifat negatif lain. Setiap kemunculan disertai kejadian yang tidak masuk akal, seperti suara aneh, penampakan kepala terpenggal di tempat gelap, lampu yang berkedip meskipun aliran listrik stabil, atau kemunculan dua sosok manusia di tempat yang sama dengan salah satunya tampak pucat, kosong, dan membusuk.
 
