@@ -1,4 +1,4 @@
-Kael and the Infinite Dunes
+Kael and Infinite Dunes
 
 Bab 1: Langit yang Tidak Berubah
 
@@ -801,5 +801,3 @@ Bukan bisikan. Bukan hitungan.
 Sebuah suara yang berbicara dengan jelas, dengan kata-kata yang dapat ia pahami.
 
 "Sekarang kau harus menghitung dirimu sendiri."
-
-
