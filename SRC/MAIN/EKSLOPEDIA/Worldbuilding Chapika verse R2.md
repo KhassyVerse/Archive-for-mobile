@@ -551,7 +551,7 @@ atau kita bisa menyebutnya level 1, level 2, level 3, hingga level 8.
 
 Matematika, Biologi, Kimia, dan Fisika berada dalam cakupan domain Prinsip Pengetahuan. Satu Prinsip dapat menampung beberapa jenis ranah yang berbeda.
 
-Dominan Kontrol Lolous menggunakan logika level 1 dalam pembahasan yang tersedia. Karena itu, pola perhitungannya digambarkan sebagai pengulangan operasi sederhana, seperti 2 × 2 × 2 dan seterusnya. Jika kemampuan tersebut menggunakan logika ranah Profesor, kompleksitasnya akan meningkat.
+Dominan Kontrol Lolous menggunakan logika level 1 dalam pembahasan yang tersedia. Karena itu, pola perhitungannya digambarkan sebagai pengulangan operasi sederhana, seperti 2 × 2 × 2 dan seterusnya.
 
 ### 7.5. Tidak Ada Keteraturan Tunggal Antarranah
 
