@@ -57,10 +57,7 @@ Alam semesta tanpa awal dan akhir diambil karena, jika alam semesta memiliki awa
 
 **Kedua,** terdapat penambahan fitur **Create Skills**. Tubuh para Perwujudan Prinsip dapat bergerak karena makhluk telah berpikir kritis. Tanpa fitur ini, pemikiran yang telah terkumpul tidak akan bertahan lama: setelah satu tangan bergerak, tangan itu tidak akan bergerak lagi. Karena itu terdapat empat karakter legenda yang pernah membuat fungsi *skill*.
 
-- **Memorial Coping** dipikirkan oleh tiga karakter dari peradaban yang sangat lama, mungkin lebih tua daripada alam semesta di dunia nyata. Fungsinya ada dua: menyimpan ingatan dan menumpuk ingatan lama dengan yang baru.
-- **Create Skills** memiliki satu fungsi: membentuk fungsi baru dan menyambungkannya dengan fungsi berikutnya. Konsepnya mirip *skill* bercabang, yaitu satu fungsi menggerakkan fungsi lain.
-
-Kesimpulannya, Hukum dapat berjalan dengan baik dan tidak berantakan karena usaha makhluk itu sendiri yang telah menyumbangkan kecerdasan mereka.
+(catatan belum selesai)
 
 ### 3.3. Kebutuhan Waktu Tak Terbatas bagi Branching Reinkarnasi KSP
 
