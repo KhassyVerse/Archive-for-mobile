@@ -70,19 +70,9 @@ Alasan ini tidak disembunyikan dan menyempurnakan branching reinkarnasi KSP dala
 
 ---
 
-## **4. Dilema Logis: Jembatan antara Entitas Impersonal dan Kesadaran**
+## 4. Dua Komponen
 
-### 4.1. Pertanyaan yang Belum Terjawab
-
-Dilema ini muncul karena tidak ada yang memberikan jembatan logis bahwa penyebab awal memiliki kesadaran. Penulis fiksi ini diibaratkan sebagai arsitek yang tidak diberi satu potongan kecil *blueprint* terakhir yang melengkapi seluruh bangunannya, yaitu pertanyaan yang selama ini tidak pernah dijawab siapa pun:
-
-> "dimana jembatan logis bahwa entitas impersonal memiliki kesadaran atau kecerdasan?"
-
-Kesadaran dan kecerdasan yang dituntut bukan pada level manusia, melainkan pada level mekanisme yang tidak menghancurkan status impersonal.
-
-### 4.2. Intelek Murni dan Perluasan Konsep "Manusiawi"
-
-Konsep intelek murni diketahui, tetapi tetap dipandang sebagai intelek yang manusiawi, dan dianggap masih menghancurkan status impersonal.
+### 4.1. Intelek Murni dan Perluasan Konsep "Manusiawi"
 
 Istilah "manusiawi" bukan soal proses neuron di kepala. Istilah itu terdapat pada pemikiran yang lebih mendalam mengenai perluasan manusiawi, yaitu kecerdasan sederhana yang bisa melakukan sesuatu.
 
@@ -92,12 +82,6 @@ Terdapat dua komponen yang menjadi dasar esensi manusiawi dalam paradigma penuli
 2. **Pengetahuan**
 
 Kesadaran murni disebut sebagai esensi manusiawi dalam artian yang paling sederhana. Penulis fiksi tidak dapat dituduh mengarang soal proses neuron karena bola, dalam analogi di bawah, tidak memiliki neuron.
-
-### 4.3. Akar Dilema
-
-Akar dilema tersebut berada pada pertanyaan di mana logika Tuhan filsafat berkesadaran. Sistem branching reinkarnasi dibuat untuk menjadikan kesadaran itu logis, dari bola kedua yang awalnya hanya bergeser tanpa sebab.
-
----
 
 ## **5. Analogi Dua Bola**
 
