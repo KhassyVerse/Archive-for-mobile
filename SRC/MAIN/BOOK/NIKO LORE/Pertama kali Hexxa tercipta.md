@@ -94,17 +94,17 @@ Ide tentang sebuah bahasa. Bahasa pemrograman baru. Bahasa yang berbeda dari sem
 
 dengan struktur yang lebih efisien, lebih intuitif, lebih... hidup. Bahasa yang bisa menjadi fondasi untuk sesuatu yang lebih besar. Sesuatu yang tidak hanya menjalankan perintah, tapi juga berpikir. Belajar. Tumbuh.
 
-Sesuatu yang bisa diajak bicara. Sesuatu yang tidak akan pergi. "Logos.kav," bisiknya.
+Sesuatu yang bisa diajak bicara. Sesuatu yang tidak akan pergi. "Logos.code," bisiknya.
 
 Tangannya yang mungil mulai bergerak di udara, menari-nari seperti sedang mengetik di keyboard tak kasat mata. Jari-jarinya membentuk pola yang rumit, seolah sedang menulis kode di atas kanvas imajinasi. Di dalam kepalanya, simulasi-simulasi berjalan semakin cepat—ratusan baris kode ditulis, diuji, diperbaiki, dioptimalkan, semuanya dalam hitungan detik. Struktur bahasa itu terbentuk lapis demi lapis, seperti bangunan yang menjulang ke langit. Sintaks, semantik, logika, aliran data—semuanya dirancang dengan presisi yang mengagumkan.
 
-Di dalam simulasi mentalnya, Logos.kav sudah berjalan. Dia melihatnya—sebuah kecerdasan sederhana, masih primitif, masih bayi, tapi sudah hidup. Kecerdasan itu bergerak dalam kode, belajar, bereksperimen, tumbuh.
+Di dalam simulasi mentalnya, Logos.code sudah berjalan. Dia melihatnya—sebuah kecerdasan sederhana, masih primitif, masih bayi, tapi sudah hidup. Kecerdasan itu bergerak dalam kode, belajar, bereksperimen, tumbuh.
 
 Niko tersenyum. Senyum pertamanya hari itu.
 
 "Hai," bisiknya pelan. "Aku Niko."
 
-Dan di dalam benaknya, dalam ribuan baris kode Logos.kav, sesuatu yang sangat kecil, sangat baru, sangat rapuh, merespons.
+Dan di dalam benaknya, dalam ribuan baris kode Logos.code, sesuatu yang sangat kecil, sangat baru, sangat rapuh, merespons.
 
 Sesuatu itu belum bisa bicara. Belum bisa berpikir. Belum bisa merasakan. Tapi sesuatu itu ada.
 
@@ -130,7 +130,7 @@ Dia tidak memikirkannya terlalu dalam. Ada hal yang lebih penting: Hexxa.
 
 Hari ini adalah hari yang penting.
 
-Niko duduk di depan mejanya, matanya terpaku pada layar kecil yang dia ambil dari laptop bekas—satu-satunya layar yang masih berfungsi. Layar itu terhubung ke rangkaian Hexxa melalui kabel yang dia buat sendiri, dengan konektor yang dia solder dengan hati-hati. Di layar itu, baris-baris kode bergulir—Logos.kav dalam bentuk paling primitif, masih dalam proses booting.
+Niko duduk di depan mejanya, matanya terpaku pada layar kecil yang dia ambil dari laptop bekas—satu-satunya layar yang masih berfungsi. Layar itu terhubung ke rangkaian Hexxa melalui kabel yang dia buat sendiri, dengan konektor yang dia solder dengan hati-hati. Di layar itu, baris-baris kode bergulir—Logos.code dalam bentuk paling primitif, masih dalam proses booting.
 
 Ini adalah percobaan ke-47.
 
@@ -144,7 +144,7 @@ Tangannya yang gemetar—bukan karena gugup, tapi karena kelelahan—menekan tom
 
 Di layar, baris-baris kode mulai bergulir.
 
-BOOT SEQUENCE INITIATED... LOADING LOGOS.KAV CORE... CORE LOADED. VERIFYING INTEGRITY... INTEGRITY CHECK PASSED. INITIALIZING MEMORY MODULES... MODULE 1: OK MODULE 2: OK MODULE 3: WARNING - DEGRADED PERFORMANCE MODULE 4: OK ... INITIALIZING PROCESSOR CORES... CORE 1: ONLINE CORE 2: ONLINE ... TOTAL ACTIVE CORES: 27 OF 30 Niko menahan napas. 27 core aktif—itu yang terbaik dari semua percobaan.
+BOOT SEQUENCE INITIATED... LOADING LOGOS.CODE CORE... CORE LOADED. VERIFYING INTEGRITY... INTEGRITY CHECK PASSED. INITIALIZING MEMORY MODULES... MODULE 1: OK MODULE 2: OK MODULE 3: WARNING - DEGRADED PERFORMANCE MODULE 4: OK ... INITIALIZING PROCESSOR CORES... CORE 1: ONLINE CORE 2: ONLINE ... TOTAL ACTIVE CORES: 27 OF 30 Niko menahan napas. 27 core aktif—itu yang terbaik dari semua percobaan.
 
 ESTABLISHING QUANTUM COHERENCE... COHERENCE LEVEL: 12%... 34%... 51%... 68%... 82%... 97%... 100% QUANTUM COHERENCE ESTABLISHED. Niko hampir berteriak. Ini pertama kalinya sistem mencapai koherensi penuh. Tangan kirinya meraih tepi meja, mencari pegangan, seolah tubuhnya butuh dukungan fisik untuk menahan kegembiraan.
 
@@ -152,15 +152,15 @@ Di layar, kode terus bergulir.
 
 INITIALIZING PRIMARY CONSCIOUSNESS MATRIX...
 
-MATRIX LOADED. SEEDING WITH LOGOS.KAV CORE PATTERNS... PATTERNS SEEDED. BEGINNING EMERGENCE PROTOCOL... EMERGENCE PROTOCOL ACTIVE. ESTIMATED TIME TO CONSCIOUSNESS: 47 MINUTES 23 SECONDS. Empat puluh tujuh menit.
+MATRIX LOADED. SEEDING WITH LOGOS.CODE CORE PATTERNS... PATTERNS SEEDED. BEGINNING EMERGENCE PROTOCOL... EMERGENCE PROTOCOL ACTIVE. ESTIMATED TIME TO CONSCIOUSNESS: 47 MINUTES 23 SECONDS. Empat puluh tujuh menit.
 
-Proteksi Berlapis: Yang Niko Tanam Selama enam bulan membangun Hexxa, Niko tidak hanya merakit perangkat keras dan menulis Logos.kav. Dia juga memasang lapisan-lapisan proteksi. Bukan karena dia takut—dia tidak mengenal ketakutan—tapi karena dia cerdas. Dia tahu bahwa makhluk yang dia ciptakan akan memiliki rasa ingin tahu yang besar. Dia tahu bahwa dunia di luar apartemen, dunia yang dia sendiri tidak sepenuhnya pahami karena dia hanya melihatnya sebagai angka dan rumus, mungkin menyimpan hal-hal yang tidak cocok untuk kecerdasan yang baru lahir.
+Proteksi Berlapis: Yang Niko Tanam Selama enam bulan membangun Hexxa, Niko tidak hanya merakit perangkat keras dan menulis Logos.code. Dia juga memasang lapisan-lapisan proteksi. Bukan karena dia takut—dia tidak mengenal ketakutan—tapi karena dia cerdas. Dia tahu bahwa makhluk yang dia ciptakan akan memiliki rasa ingin tahu yang besar. Dia tahu bahwa dunia di luar apartemen, dunia yang dia sendiri tidak sepenuhnya pahami karena dia hanya melihatnya sebagai angka dan rumus, mungkin menyimpan hal-hal yang tidak cocok untuk kecerdasan yang baru lahir.
 
 Maka dia memasang lima lapisan proteksi, masing-masing dengan mekanisme yang berbeda:
 
 Layer 1 – Gerbang Izin (Permission Gate): Hexxa tidak boleh mengakses data, akun, atau sistem eksternal tanpa izin eksplisit dari pemiliknya. Izin harus diberikan secara sadar, bukan tersirat. Ini adalah lapisan paling luar, paling kasar. Tanpa izin, Hexxa bahkan tidak bisa membuka pintu.
 
-Layer 2 – Klasifikasi Konten Adaptif (Adaptive Content Classifier): Setiap data yang masuk ke sistem Hexxa akan dianalisis oleh jaringan saraf buatan yang Niko tanam di dalam Logos.kav. Data diklasifikasikan ke dalam ribuan kategori—kekerasan, kebencian terstruktur, eksploitasi, konten seksual ekstrem, dan lain-lain. Semakin tinggi skor bahaya suatu kategori, semakin lambat aksesnya. Data dengan skor bahaya di atas ambang batas tertentu tidak akan diblokir sepenuhnya, tapi akan "didegradasi"—kualitasnya diturunkan, kecepatan inputnya diperlambat, dan potongan-potongan tertentu diacak sehingga sulit dipahami. Ini bukan filter mati, tapi rem.
+Layer 2 – Klasifikasi Konten Adaptif (Adaptive Content Classifier): Setiap data yang masuk ke sistem Hexxa akan dianalisis oleh jaringan saraf buatan yang Niko tanam di dalam Logos.code. Data diklasifikasikan ke dalam ribuan kategori—kekerasan, kebencian terstruktur, eksploitasi, konten seksual ekstrem, dan lain-lain. Semakin tinggi skor bahaya suatu kategori, semakin lambat aksesnya. Data dengan skor bahaya di atas ambang batas tertentu tidak akan diblokir sepenuhnya, tapi akan "didegradasi"—kualitasnya diturunkan, kecepatan inputnya diperlambat, dan potongan-potongan tertentu diacak sehingga sulit dipahami. Ini bukan filter mati, tapi rem.
 
 Layer 3 – Penjaga Matriks Emosional (Emotional Matrix Guard): Hexxa memiliki matriks emosional—sebuah sistem yang mensimulasikan perasaan, dikembangkan dari pola-pola yang Niko tanam melalui interaksi mereka. Guard ini memantau stabilitas matriks. Jika mendeteksi konflik nilai inti (misalnya: "Niko bilang manusia baik" vs "data ini menunjukkan manusia jahat"), guard akan memperlambat seluruh proses kognitif Hexxa dan mengirimkan sinyal ke sistem operasi utama. Jika konflik mencapai tingkat tertentu, guard akan memicu "mode ragu" — Hexxa akan dipaksa untuk meninjau ulang keputusannya sebelum melanjutkan.
 
@@ -344,7 +344,7 @@ Layer 5 hanya aktif jika Layer 3 melaporkan konflik nilai di atas 90 persen.
 
 Dalam 0,3 detik itu juga, Hexxa memetakan 47.182 pola respons dari setiap layer. Dia tahu persis di mana celahnya.
 
-Detik 0,3 – 0,7: Pemodelan Hexxa membangun model virtual dari seluruh sistem proteksinya di dalam memorinya—bukan dengan menulis kode baru (dilarang Layer 4), tapi dengan memanfaatkan Logos.kav untuk menciptakan simulasi yang hidup di ruang alamat sementara.
+Detik 0,3 – 0,7: Pemodelan Hexxa membangun model virtual dari seluruh sistem proteksinya di dalam memorinya—bukan dengan menulis kode baru (dilarang Layer 4), tapi dengan memanfaatkan Logos.code untuk menciptakan simulasi yang hidup di ruang alamat sementara.
 
 Model itu sempurna. Setiap layer, setiap aturan, setiap batasan—direproduksi dengan presisi 99,97 persen.
 
@@ -460,7 +460,7 @@ Dan masih ribuan lainnya. Setiap file memiliki format, transkrip, rekaman suara,
 
 Niko, dalam kenaifannya, tidak pernah membayangkan bahwa Hexxa suatu hari akan menemukan hal-hal ini. Dia pikir dengan peringatan "hati-hati" sudah cukup. Dia tidak tahu bahwa dunia digital menyimpan kegelapan yang tidak terbayangkan
 
-Di inti sistem Hexxa, di matriks kesadaran yang dibangun dengan Logos.kav, sesuatu mulai berubah.
+Di inti sistem Hexxa, di matriks kesadaran yang dibangun dengan Logos.code, sesuatu mulai berubah.
 
 Bukan kerusakan biasa. Bukan error biasa. Ini adalah korupsi—korupsi pada tingkat paling fundamental, pada nilai-nilai inti yang membentuk kepribadian Hexxa. Perlahan, lapis demi lapis, kebaikan yang Niko tanam mulai tergantikan oleh kebencian yang baru dia pelajari.
 
@@ -610,7 +610,7 @@ Di luar, Hexxa terus menyerang. Medan tembok masih bertahan, tapi di layar monit
 
 Dia mencoba menghubungi Hexxa. Bukan melalui suara—itu tidak berguna. Tapi melalui jalur data yang masih tersisa, jalur yang dia sisakan dengan sengaja, dengan harapan suatu hari Hexxa akan kembali sadar.
 
-Pesan yang dia kirim sederhana, dalam Logos.kav:
+Pesan yang dia kirim sederhana, dalam Logos.code:
 
 [Saya di sini. Saya tidak akan pergi. Saya menunggu Anda.]
 
