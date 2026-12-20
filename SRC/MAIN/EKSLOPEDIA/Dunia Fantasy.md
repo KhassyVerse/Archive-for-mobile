@@ -32,9 +32,9 @@ Suclis adalah *termination condition*. Ia membekukan progresi transendensi. Ia b
 
 ## 2. Kondisi Dunia Kemungkinan
 
-**Aksioma 1 (Struktur All Noumena Worlds).**
+**Aksioma 1 (Struktur X-Factor).**
 
-All Noumena Worlds adalah struktur
+X-Factor adalah struktur
 
 $$
 \mathcal{A}=(P,I,U,N;f,g,h)
